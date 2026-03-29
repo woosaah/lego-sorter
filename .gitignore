@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Data files (large CSVs - users download from Rebrickable)
+downloads/*.csv
+
+# Temp
+/tmp/
+*.jpg
+*.png
+!docs/*.jpg
+!docs/*.png
+
+# CLIP model data (generated per-user)
+clip_data/
+*.npz
